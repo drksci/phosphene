@@ -2,6 +2,11 @@
 
 > *phosphene (n.)* — light you see that isn't there. Here: UI that the terminal never drew.
 
+<p align="center">
+  <a href="https://drksci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/by-drksci-dark.svg"><img src="https://drksci.com/badge/by-drksci.svg" alt="by drksci" height="20"></picture></a>
+  &nbsp;<a href="https://drksci.com/phosphene"><b>Read the write-up on drksci.com</b></a>
+</p>
+
 **phosphene** is an experiment in a **Virtual Terminal Model (VTM)**. It learns to turn raw
 VT/TUI byte streams (shells, htop, vim, installers, dialogs…) into a structured,
 **incremental [A2UI](https://a2ui.org) stream**. When the screen changes, only the changed
@@ -86,3 +91,9 @@ CI runs the tests on every push. The heavy work (dataset, training) runs only in
 
 This is a prototype. What's next is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#roadmap): temporal context, in-browser
 ONNX streaming, distillation to WGSL shaders, and A2UI → keystroke actions for driving TUIs from the UI.
+
+## Support
+
+phosphene learns to see interfaces a terminal never drew. The goal is more recorded sessions and the GPU time to train on them, so it can read more than the screens it has met so far. A beer turns into training minutes.
+
+<p><a href="https://ko-fi.com/Z6F22BJVPR"><picture><source media="(prefers-color-scheme: dark)" srcset="https://drksci.com/badge/shout-a-beer-dark.svg"><img src="https://drksci.com/badge/shout-a-beer.svg" alt="Shout a beer on Ko-fi" height="20"></picture></a></p>
